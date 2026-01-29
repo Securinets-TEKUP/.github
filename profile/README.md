@@ -1,1 +1,1 @@
-![Securinets TEK-UP](  https://i.ibb.co/1JB2r1FZ/cover.png  )
+[![Securinets TEK-UP](https://i.postimg.cc/bvpHnVCf/cover.png)](https://postimg.cc/9Dg75bHL)
